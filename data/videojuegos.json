@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "titulo": "Minecraft",
+    "genero": "Sandbox",
+    "precio": 25000,
+    "plataformas": ["PC", "PS5", "Xbox"],
+    "stock": 15,
+    "activo": true
+  }
+]
+
